@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list App</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="JS/script.js"></script>
+</head>
+<body>
+    <h1>TO DO LIST</h1>
+    <div class="main">
+    <form action="">
+        <fieldset>
+        <div class="content">
+        Assigned to :- <input type="text" id="Name" class="input" oninput="onlyCharcter(); btnInabled()"><br>
+        Task :- <input type="text" id="Task" class="input" oninput="onlyCharcter(); btnInabled()"><br>
+        Description :- <textarea id="Description" class="input" oninput="btnInabled()">
+
+        </textarea><br>
+        Date of Assignment :- <input type="date" name="" id="Assi_date" oninput="btnInabled()"><br>
+        Priority :- <select id="Priority" onchange="btnInabled()">
+            <option value="">Select Priority</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select><br>
+        deadline :- <input type="radio" value="Within 1 Week" name="deadline" id="" onclick="btnInabled()">Within 1 Week
+        <input type="radio" name="deadline" value="Within 2 Week" id="" onclick="btnInabled()">Within 2 Week
+        <input type="radio" name="deadline" value="Within 3 Week" id="" onclick="btnInabled()">Within 3 Week
+        <input type="radio" name="deadline" value="Within 4 Week" id="" onclick="btnInabled()">Within 4 Week<br>
+
+        Status :- <input type="checkbox" name="Status" value="Not Started" id="" onclick="btnInabled()">Not Started
+        <input type="checkbox" name="Status" value="In Progress" id="" onclick="btnInabled()">In Progress
+        <input type="checkbox" name="Status" value="Completed" id="" onclick="btnInabled()">Completed
+        <input type="checkbox" name="Status" value="Needs Info" id="" onclick="btnInabled()">Needs Info
+        <input type="checkbox" name="Status" value="On Hold" id="" onclick="btnInabled()">On Hold
+        <input type="checkbox" name="Status" value="Cancelled" id="" onclick="btnInabled()">Cancelled
+        <br>
+        <button type="button" id="add" onclick="showContant(); btnContantHide()" disabled>Add Task</button>
+        </div>
+        </fieldset>
+    </form>
+    </div>
+    <table id="table">
+    <thead>
+        <tr>
+            <th>Assigned to</th>
+            <th>Task</th>
+            <th>Description</th>
+            <th>Date of Assignment</th>
+            <th>Priority</th>
+            <th>deadline</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+
+    <tbody id="tableBody"></tbody>
+    </table>
+</body>
+</html>

@@ -1,0 +1,79 @@
+body{
+    background-color: rgb(216, 214, 214);
+    overflow-x : hidden;
+}
+.main{
+    width: 55vw;
+    height: 55vh;
+    /* border: 1px solid red; */
+    position: relative;
+    left: 23vw;
+    top: 20vh;
+}
+fieldset{
+    height: 50vh;
+    border-radius: 10px;
+    background-color: cadetblue;
+    border: none;
+    box-shadow: 0px 0px 10px 2px black;
+}
+.content{
+    position: relative;
+    top: 5vh;
+    left: 30px;
+}
+legend{
+    color: rgb(237, 240, 241);
+}
+h1{
+    position: relative;
+    top: 50px;
+    left: 43vw;
+    color: rgb(61, 60, 59);
+}
+.input{
+    width: 280px;
+    border-radius: 5px;
+    border: none;
+}
+#Name,#Task{
+    height: 25px;
+}
+#Task{
+    position: relative;
+    left: 46px;
+    margin: 5px 0px;
+}
+#Assi_date{
+    width: 228px;
+    height: 25px;
+    border: none;
+    border-radius: 5px;
+    margin: 10px 0px;
+}
+#Priority{
+    position: relative;
+    left: 50px;
+    width: 250px;
+    margin: 10px 0px;
+}
+#add{
+    margin-top: 10px;
+    background-color: brown;
+    /* border: 1px solid rgb(211, 195, 195); */
+    /* box-shadow: 0px 0px 10px 2px black; */
+    border: none;
+    color: white;
+    border-radius: 5px;
+    height: 25px;
+}
+table,tr,th,td{
+    border: 1px solid black;
+}
+table{
+    position: relative;
+    left: 300px;
+    top: 200px;
+    display: none;
+    width: 750px;
+}
